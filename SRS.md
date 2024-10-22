@@ -1,4 +1,4 @@
-# We are building a Chatbot named Infinity Chat Service Provider
+ We are building a Chatbot named Infinity Chat Service Provider
 ## SRS prepared by
 *  Sihab Mahmud- 211 2160 642
 *  Soleman Hossain- 2021682 042
