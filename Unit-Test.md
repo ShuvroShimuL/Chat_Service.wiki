@@ -115,14 +115,14 @@ import streamlit as st
 from page import login  # Replace `page` with the actual module name where the `login` function is defined
 
 class TestLogin(unittest.TestCase):
-    @patch("page.st.text_input")
-    @patch("page.st.button")
-    @patch("page.auth.sign_in_with_email_and_password")
-    @patch("page.st.success")
-    @patch("page.st.warning")
-    @patch("page.subprocess.Popen")
-    @patch("page.os._exit")
-    def test_successful_login(
+        @patch("page.st.text_input")
+        @patch("page.st.button")
+        @patch("page.auth.sign_in_with_email_and_password")
+        @patch("page.st.success")
+        @patch("page.st.warning")
+        @patch("page.subprocess.Popen")
+        @patch("page.os._exit")
+        def test_successful_login(
         self,
         mock_exit,
         mock_popen,
@@ -147,22 +147,22 @@ class TestLogin(unittest.TestCase):
         mock_exit.assert_called_once_with(0)  # Ensure the application exits
         mock_warning.assert_not_called()  # Ensure no warnings are displayed
 
-    @patch("page.st.text_input")
-    @patch("page.st.button")
-    @patch("page.auth.sign_in_with_email_and_password")
-    @patch("page.st.success")
-    @patch("page.st.warning")
-    @patch("page.subprocess.Popen")
-    @patch("page.os._exit")
-    def test_failed_login(
-        self,
-        mock_exit,
-        mock_popen,
-        mock_warning,
-        mock_success,
-        mock_sign_in,
-        mock_button,
-        mock_text_input,
+        @patch("page.st.text_input")
+        @patch("page.st.button")
+        @patch("page.auth.sign_in_with_email_and_password")
+        @patch("page.st.success")
+        @patch("page.st.warning")
+        @patch("page.subprocess.Popen")
+        @patch("page.os._exit")
+        def test_failed_login(
+            self,
+            mock_exit,
+            mock_popen,
+            mock_warning,
+            mock_success,
+            mock_sign_in,
+            mock_button,
+            mock_text_input,
     ):
         # Mock user inputs
         mock_text_input.side_effect = ["showrav5665@gmail.com", "wrongpassword"]
